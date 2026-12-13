@@ -7,22 +7,22 @@ This Repository is designed to help data scientists, backend developers and AI e
 ### 🧭 Repository Modules
 
 1️⃣	Introduction to APIs:	What are APIs, how REST works, HTTP methods, status codes, and best practices.  
-2️⃣	Introduction to FastAPI:	FastAPI essentials, comparison with Flask, type hinting, async support, and Pydantic.
-3️⃣	Building Basic APIs:	Creating routes, Request/Response Models, Query & Path parameters, and Validations.
-4️⃣	Database Integration:	SQL integration using ORMs/ODMs.
-5️⃣	Machine Learning Model Integration:	Load and serve ML models.
-6️⃣	Advanced FastAPI Concepts:	Dependency injection, JWT authentication, API key management, Middlewares, and Error Handling.
-7️⃣	Testing and Debugging:	Writing unit & integration tests with pytest, debugging tips, and FastAPI’s Swagger UI.
-8️⃣	Performance Optimization: and Monitoring	Caching with Redis and Monitoring with Prometheus & Grafana.
+2️⃣	Introduction to FastAPI:	FastAPI essentials, comparison with Flask, type hinting, async support, and Pydantic.  
+3️⃣	Building Basic APIs:	Creating routes, Request/Response Models, Query & Path parameters, and Validations.  
+4️⃣	Database Integration:	SQL integration using ORMs/ODMs.  
+5️⃣	Machine Learning Model Integration:	Load and serve ML models.  
+6️⃣	Advanced FastAPI Concepts:	Dependency injection, JWT authentication, API key management, Middlewares, and Error Handling.  
+7️⃣	Testing and Debugging:	Writing unit & integration tests with pytest, debugging tips, and FastAPI’s Swagger UI.  
+8️⃣	Performance Optimization: and Monitoring	Caching with Redis and Monitoring with Prometheus & Grafana.  
 
 ### 🛠️ Tech Stack
-🐍 Python
-⚡ FastAPI
-🔐 JWT Authentication
-🧪 Pytest
-🧠 Scikit-learn
-🛢️ SQL
-🧰 Docker & Docker Compose
-🔁 Redis
-📊 Prometheus + Grafana
-☁️ Render Deployment
+🐍 Python  
+⚡ FastAPI  
+🔐 JWT Authentication  
+🧪 Pytest  
+🧠 Scikit-learn  
+🛢️ SQL  
+🧰 Docker & Docker Compose  
+🔁 Redis  
+📊 Prometheus + Grafana  
+☁️ Render Deployment  
