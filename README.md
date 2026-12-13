@@ -6,7 +6,7 @@ This Repository is designed to help data scientists, backend developers and AI e
 
 ### 🧭 Repository Modules
 
-1️⃣	Introduction to APIs:	What are APIs, how REST works, HTTP methods, status codes, and best practices.
+1️⃣	Introduction to APIs:	What are APIs, how REST works, HTTP methods, status codes, and best practices.  
 2️⃣	Introduction to FastAPI:	FastAPI essentials, comparison with Flask, type hinting, async support, and Pydantic.
 3️⃣	Building Basic APIs:	Creating routes, Request/Response Models, Query & Path parameters, and Validations.
 4️⃣	Database Integration:	SQL integration using ORMs/ODMs.
